@@ -33,7 +33,7 @@
 **Three UI Modes**
 
 - `mounted` — modern JS/React micro-frontends inside the Web Console
-- `server-rendered` — legacy PHP/HTML/jQuery apps plugged in as-is
+- `server-rendered` — existing server-rendered HTML web apps plugged in as-is
 - `api-only` — headless backends for scripts and services
 
 **Fine-grained path-based RBAC** — Pure path grants with wildcards (e.g., `/Routes/billing/*`, `/Accounting/800101`), Principals (Users, Groups, Roles, Service Accounts), scoped personal API tokens, and central audit logs. IAM Policy assigns those grants so every request through the Gateway stays within the signed-in Principal’s permissions.
