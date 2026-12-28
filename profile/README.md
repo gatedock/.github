@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://gatedock.org">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://gatedock.org/brand/gatedock-lockup-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://gatedock.org/brand/gatedock-lockup-light.svg">
-      <img src="https://gatedock.org/brand/gatedock-lockup-light.svg" alt="GateDock" width="230">
-    </picture>
+    <img src="./gatedock-lockup.svg" alt="GateDock" width="270">
   </a>
 </p>
 
