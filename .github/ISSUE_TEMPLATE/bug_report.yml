@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a problem with GateDock
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do **not** use this form for security vulnerabilities. Follow [SECURITY.md](https://github.com/gatedock/.github/blob/main/SECURITY.md) instead.
+
+        Redact secrets, tokens, cookies, passwords, and personal data from logs and screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: GateDock release, image tag, or git commit.
+      placeholder: v0.1.0, edge, or a commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: Deployment mode
+      description: How GateDock is running.
+      options:
+        - Local binary
+        - Docker
+        - Docker Compose
+        - Helm
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, in order.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant logs. Redact secrets, tokens, cookies, passwords, and personal data before you submit.
+      render: shell
+    validations:
+      required: false
